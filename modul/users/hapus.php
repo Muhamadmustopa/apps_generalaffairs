@@ -1,0 +1,1 @@
+<?php require_once '../../auth.php'; require_once '../../config/db.php'; if($_SESSION['user']['role']!=='admin'){ die('Hanya admin.'); } $id=intval($_GET['id']??0); $conn->query("DELETE FROM users WHERE id={$id}"); header('Location: index.php'); exit; ?>
